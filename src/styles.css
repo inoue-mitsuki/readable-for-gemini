@@ -1,0 +1,44 @@
+[data-markdown-text-style="assistant-message"]:not([data-message-author-role="user"] *) :is(h1, h2, h3):not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"])):not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"]) *) {
+  padding-inline-start: .55em;
+  border-inline-start: .22em solid currentColor;
+}
+[data-markdown-text-style="assistant-message"]:not([data-message-author-role="user"] *) h1:not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"])):not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"]) *) { border-color: #7c4dff; border-color: var(--chatgpt-readable-purple, #7c4dff); }
+[data-markdown-text-style="assistant-message"]:not([data-message-author-role="user"] *) h2:not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"])):not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"]) *) { border-color: #086f8c; border-color: var(--chatgpt-readable-teal, #086f8c); }
+[data-markdown-text-style="assistant-message"]:not([data-message-author-role="user"] *) h3:not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"])):not(:is(button, input, textarea, select, code, pre, kbd, samp, script, style, .katex, .MathJax, [role="math"], math, [contenteditable="true"], [role~="button"], [role~="link"], [role~="checkbox"], [role~="radio"], [role~="switch"], [role~="textbox"], [role~="combobox"], [role~="searchbox"], [role~="slider"], [role~="spinbutton"], [role~="scrollbar"], [role~="menuitem"], [role~="menuitemcheckbox"], [role~="menuitemradio"], [role~="option"], [role~="tab"], [role~="treeitem"], [role~="gridcell"], [role~="grid"], [role~="listbox"], [role~="menu"], [role~="menubar"], [role~="radiogroup"], [role~="tablist"], [role~="tree"], [role~="treegrid"]) *) { border-color: #a14d17; border-color: var(--chatgpt-readable-orange, #a14d17); }
+::highlight(chatgpt-readable-strong) { background-color: rgba(255, 193, 7, .22); }
+::highlight(chatgpt-readable-heading-1) { color: #7c4dff; color: var(--chatgpt-readable-purple, #7c4dff); }
+::highlight(chatgpt-readable-heading-2) { color: #086f8c; color: var(--chatgpt-readable-teal, #086f8c); }
+::highlight(chatgpt-readable-heading-3) { color: #a14d17; color: var(--chatgpt-readable-orange, #a14d17); }
+::highlight(chatgpt-readable-number) { color: #995500; color: var(--chatgpt-readable-number, #995500); }
+::highlight(chatgpt-readable-positive) { color: #087449; color: var(--chatgpt-readable-positive, #087449); }
+::highlight(chatgpt-readable-negative) { color: #c13a35; color: var(--chatgpt-readable-negative, #c13a35); }
+::highlight(chatgpt-readable-percent) { color: #1769aa; color: var(--chatgpt-readable-blue, #1769aa); }
+::highlight(chatgpt-readable-money) { color: #8a3fc2; color: var(--chatgpt-readable-money, #8a3fc2); }
+::highlight(chatgpt-readable-positive-keyword) { color: #087449; color: var(--chatgpt-readable-positive, #087449); }
+::highlight(chatgpt-readable-negative-keyword) { color: #c13a35; color: var(--chatgpt-readable-negative, #c13a35); }
+::highlight(chatgpt-readable-attention-keyword) { color: #8a3fc2; color: var(--chatgpt-readable-money, #8a3fc2); }
+::highlight(chatgpt-readable-link) { color: #1769aa; color: var(--chatgpt-readable-blue, #1769aa); }
+
+/* Keep the light palette. Explicit page themes take priority over the OS. */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light):not([data-theme="light"]) {
+    --chatgpt-readable-purple: #b69aff;
+    --chatgpt-readable-teal: #72cbe5;
+    --chatgpt-readable-orange: #efb07e;
+    --chatgpt-readable-number: #e6ad61;
+    --chatgpt-readable-positive: #63d6a3;
+    --chatgpt-readable-negative: #ff918b;
+    --chatgpt-readable-blue: #79baff;
+    --chatgpt-readable-money: #cb9bff;
+  }
+}
+:root.dark, :root[data-theme="dark"] {
+    --chatgpt-readable-purple: #b69aff;
+    --chatgpt-readable-teal: #72cbe5;
+    --chatgpt-readable-orange: #efb07e;
+    --chatgpt-readable-number: #e6ad61;
+    --chatgpt-readable-positive: #63d6a3;
+    --chatgpt-readable-negative: #ff918b;
+    --chatgpt-readable-blue: #79baff;
+    --chatgpt-readable-money: #cb9bff;
+}

@@ -1,0 +1,9 @@
+{
+  "name": "chatgpt-readable",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "build": "node scripts/build-gemini.js" },
+  "devDependencies": { "esbuild": "0.25.10", "jsdom": "27.0.0" }
+}
